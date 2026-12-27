@@ -1,0 +1,18 @@
+{
+  "name": "demukae-bot-starter",
+  "version": "0.1.0",
+  "description": "自己紹介チャンネルへの投稿をきっかけにロールを付与し、初参加メンバーを出迎える最小構成のDiscord Bot（公開配布用ひな形）",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/index.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
