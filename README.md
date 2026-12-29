@@ -48,5 +48,12 @@ npm start
 npm test
 ```
 
+## 関連書籍
+本Botは、共著『Discordで人が動く技術　100人入って1人しか動かない場を、自走する場に変える』（星野宇潮・由宇霧 著／スペースデータ出版）の実装例（出迎えと初期ロール付与の仕組み）を最小構成のひな形としてまとめたものです。
+
+- 書籍特設サイト（試し読み・無料AI設計パック・12の原因診断）：https://invaders.co.jp/books/discord/
+- 紙版（Amazon）：https://www.amazon.co.jp/dp/4911919035/
+- Kindle版（Amazon）：https://www.amazon.co.jp/dp/B0HVJ8VNK8/
+
 ## ライセンス
 MIT License
